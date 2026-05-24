@@ -1,0 +1,71 @@
+/* Navbar background */
+.navbar{
+    background-color: #1e293b !important;
+    padding: 15px;
+}
+
+/* Brand logo/text */
+.navbar-brand{
+    color: white !important;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+/* Navbar links */
+.nav-link{
+    color: white !important;
+    margin-right: 15px;
+    transition: 0.3s;
+    font-size: 18px;
+}
+
+/* Hover effect */
+.nav-link:hover{
+    color: #38bdf8 !important;
+    transform: scale(1.05);
+}
+
+/* Active link */
+.nav-link.active{
+    color: #facc15 !important;
+    font-weight: bold;
+}
+
+/* Dropdown menu */
+.dropdown-menu{
+    background-color: #334155;
+    border: none;
+}
+
+/* Dropdown items */
+.dropdown-item{
+    color: white;
+    transition: 0.3s;
+}
+
+/* Dropdown hover */
+.dropdown-item:hover{
+    background-color: #38bdf8;
+    color: black;
+}
+
+/* Search box */
+.form-control{
+    border-radius: 20px;
+    border: none;
+    padding: 8px 15px;
+}
+
+/* Search button */
+.btn-outline-success{
+    border-radius: 20px;
+    border: 2px solid #38bdf8;
+    color: #38bdf8;
+    transition: 0.3s;
+}
+
+/* Button hover */
+.btn-outline-success:hover{
+    background-color: #38bdf8;
+    color: black;
+}
